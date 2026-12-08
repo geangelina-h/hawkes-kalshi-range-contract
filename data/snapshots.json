@@ -1,0 +1,82 @@
+{
+ "2026-03-24": {
+  "horizon": "9 months",
+  "role": "calibrate",
+  "file": "kalshi_KXBTCY_snapshot_2026-03-24.csv",
+  "S0": 70495.99,
+  "T_days": 283.125,
+  "T_years": 0.7756849315068494,
+  "r": 0.03697,
+  "sum_of_mids": 1.0415
+ },
+ "2026-03-31": {
+  "horizon": "9 months",
+  "role": "test",
+  "file": "kalshi_KXBTCY_snapshot_2026-03-31.csv",
+  "S0": 67881.14,
+  "T_days": 276.125,
+  "T_years": 0.7565068493150685,
+  "r": 0.03687,
+  "sum_of_mids": 1.026
+ },
+ "2026-06-29": {
+  "horizon": "6 months",
+  "role": "calibrate",
+  "file": "kalshi_KXBTCY_snapshot_2026-06-29.csv",
+  "S0": 59340.01,
+  "T_days": 186.125,
+  "T_years": 0.5099315068493151,
+  "r": 0.03738,
+  "sum_of_mids": 0.99
+ },
+ "2026-07-06": {
+  "horizon": "6 months",
+  "role": "test",
+  "file": "kalshi_KXBTCY_snapshot_2026-07-06.csv",
+  "S0": 63510.63,
+  "T_days": 179.125,
+  "T_years": 0.49075342465753424,
+  "r": 0.03749,
+  "sum_of_mids": 0.9995
+ },
+ "2026-09-23": {
+  "horizon": "3 months",
+  "role": "calibrate",
+  "file": "kalshi_KXBTCY_snapshot_2026-09-23.csv",
+  "S0": 86360.01,
+  "T_days": 100.125,
+  "T_years": 0.2743150684931507,
+  "r": 0.04086,
+  "sum_of_mids": 0.988
+ },
+ "2026-09-30": {
+  "horizon": "3 months",
+  "role": "test",
+  "file": "kalshi_KXBTCY_snapshot_2026-09-30.csv",
+  "S0": 83404.75,
+  "T_days": 93.125,
+  "T_years": 0.2551369863013699,
+  "r": 0.04148,
+  "sum_of_mids": 0.99
+ },
+ "2026-11-23": {
+  "horizon": "1 month",
+  "role": "calibrate",
+  "file": "kalshi_KXBTCY_snapshot_2026-11-23.csv",
+  "S0": 60767.63,
+  "T_days": 39.125,
+  "T_years": 0.10719178082191781,
+  "r": 0.0421,
+  "sum_of_mids": 0.989
+ },
+ "2026-11-30": {
+  "horizon": "1 month",
+  "role": "test",
+  "file": "kalshi_KXBTCY_snapshot_2026-11-30.csv",
+  "S0": 59850.8,
+  "T_days": 32.125,
+  "T_years": 0.08801369863013699,
+  "r": 0.0424,
+  "sum_of_mids": 1.0005
+ }
+}
